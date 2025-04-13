@@ -116,14 +116,31 @@ Figura 2: Exemplo de Planilha de Defeitos
 
 | Id  | Descrição do Teste | Resultado | Evidência |
 | --- | --- | --- | --- |
-| 1   | **Teste 1 – Início da Simulação**<br><br>**Preparar**: Verifique se o botão “Iniciar Simulação” está visível na tela inicial.<br><br>**Executar**: Clique no botão.<br><br>**Verificar**: A área do simulador deve aparecer na tela com os e-mails de exemplo. | Aprovado |  |
-| 2   | **Teste 2 – Lista de E-mails Aparecendo**<br><br>**Preparar**: Com o simulador já aberto após o clique no botão de iniciar.<br><br>**Executar**: Observe a lista lateral com os três botões de e-mails.<br><br>**Verificar**: Devem aparecer os botões com os nomes dos e-mails simulados: "Atualização de senha", "Promoção imperdível" e "Compra desconhecida". | Aprovado |  |
-| 3   | **Teste 3 – Visualização do Conteúdo do E-mail**<br><br>**Preparar:** A simulação já deve estar aberta.<br><br>**Executar:** Clique em um dos botões de e-mail (ex: “Atualização de senha”).<br><br>**Verificar:** O conteúdo do e-mail deve ser exibido no lado direito com as informações "De", "Para", "Assunto" e o corpo da mensagem. | Aprovado |  |
-| 4   | **Teste 4 – Exibição da Pergunta**<br><br>**Preparar**: Um e-mail já foi selecionado.<br><br>**Executar**: Observe abaixo do conteúdo do e-mail.<br><br>**Verificar**: Deve aparecer a pergunta “Você acha que este e-mail é legítimo ou um golpe?” com dois botões: “É legítimo” e “É um golpe”. | Aprovado |  |
-| 5   | **Teste 5 – Feedback após Resposta**<br><br>**Preparar**: Um e-mail está sendo visualizado e a pergunta foi exibida.<br><br>**Executar**: Clique em um dos botões de resposta (por exemplo: “É um golpe”).<br><br>**Verificar**: Um toast de feedback deve aparecer com a explicação se a resposta está correta ou incorreta. | Escolher um item. |  |
-| 6   | **Teste 6 – Fechar o Feedback com Clique**<br><br>**Preparar**: O feedback está visível após responder.<br><br>**Executar**: Clique em qualquer lugar da tela fora do toast.<br><br>**Verificar**: O toast de feedback deve desaparecer. | Aprovado |  |
-| 7   | **Teste 7 – Reinício da Simulação após Feedback**<br><br>**Preparar**: O feedback foi fechado com clique fora.<br><br>**Executar**: Observe o conteúdo principal.<br><br>**Verificar**: O conteúdo do e-mail e a pergunta devem desaparecer, voltando ao estado inicial, apenas com os botões de e-mail visíveis. | Aprovado |  |
-| 8   | **Teste 8 – Encerrar Simulação**<br><br>**Preparar**: A simulação está em andamento.<br><br>**Executar**: Clique no botão “Encerrar Simulação”.<br><br>**Verificar**: A simulação desaparece e o botão “Iniciar Simulação” volta a aparecer como no início. | Aprovado |  |
+| 1   | **Teste 1 – Início da Simulação**<br><br>**Preparar**: Verifique se o botão “Iniciar Simulação” está visível na tela inicial.<br><br>**Executar**: Clique no botão.<br><br>**Verificar**: A área do simulador deve aparecer na tela com os e-mails de exemplo. | Aprovado | 
+![image](https://github.com/user-attachments/assets/e0000dd8-fb67-4cb1-9f97-68b2187dffce)
+![image](https://github.com/user-attachments/assets/00a5b435-5646-40d0-b5e5-93ab7a1ac066)
+ |
+| 2   | **Teste 2 – Lista de E-mails Aparecendo**<br><br>**Preparar**: Com o simulador já aberto após o clique no botão de iniciar.<br><br>**Executar**: Observe a lista lateral com os três botões de e-mails.<br><br>**Verificar**: Devem aparecer os botões com os nomes dos e-mails simulados: "Atualização de senha", "Promoção imperdível" e "Compra desconhecida". | Aprovado | 
+![image](https://github.com/user-attachments/assets/f27a39bc-a0c0-49dd-94cc-5c0269f0de4e)
+ |
+| 3   | **Teste 3 – Visualização do Conteúdo do E-mail**<br><br>**Preparar:** A simulação já deve estar aberta.<br><br>**Executar:** Clique em um dos botões de e-mail (ex: “Atualização de senha”).<br><br>**Verificar:** O conteúdo do e-mail deve ser exibido no lado direito com as informações "De", "Para", "Assunto" e o corpo da mensagem. | Aprovado | 
+![image](https://github.com/user-attachments/assets/2562adba-cb5a-4d23-b9bb-d55e5b275755)
+ |
+| 4   | **Teste 4 – Exibição da Pergunta**<br><br>**Preparar**: Um e-mail já foi selecionado.<br><br>**Executar**: Observe abaixo do conteúdo do e-mail.<br><br>**Verificar**: Deve aparecer a pergunta “Você acha que este e-mail é legítimo ou um golpe?” com dois botões: “É legítimo” e “É um golpe”. | Aprovado | 
+![image](https://github.com/user-attachments/assets/c3a7d2b8-fc29-4c3d-b57b-836d3f54ff41)
+ |
+| 5   | **Teste 5 – Feedback após Resposta**<br><br>**Preparar**: Um e-mail está sendo visualizado e a pergunta foi exibida.<br><br>**Executar**: Clique em um dos botões de resposta (por exemplo: “É um golpe”).<br><br>**Verificar**: Um toast de feedback deve aparecer com a explicação se a resposta está correta ou incorreta. | Escolher um item. | 
+![image](https://github.com/user-attachments/assets/d4300034-f756-43ce-b647-fd72dce4f3eb)
+ |
+| 6   | **Teste 6 – Fechar o Feedback com Clique**<br><br>**Preparar**: O feedback está visível após responder.<br><br>**Executar**: Clique em qualquer lugar da tela fora do toast.<br><br>**Verificar**: O toast de feedback deve desaparecer. | Aprovado | 
+![image](https://github.com/user-attachments/assets/dc85c362-18cc-4a41-8ee6-dd9bec4df79a)
+ |
+| 7   | **Teste 7 – Reinício da Simulação após Feedback**<br><br>**Preparar**: O feedback foi fechado com clique fora.<br><br>**Executar**: Observe o conteúdo principal.<br><br>**Verificar**: O conteúdo do e-mail e a pergunta devem desaparecer, voltando ao estado inicial, apenas com os botões de e-mail visíveis. | Aprovado | 
+![image](https://github.com/user-attachments/assets/f9a58f96-df69-48db-bda2-dca299e3f848)
+ |
+| 8   | **Teste 8 – Encerrar Simulação**<br><br>**Preparar**: A simulação está em andamento.<br><br>**Executar**: Clique no botão “Encerrar Simulação”.<br><br>**Verificar**: A simulação desaparece e o botão “Iniciar Simulação” volta a aparecer como no início. | Aprovado | 
+![image](https://github.com/user-attachments/assets/dc3d0777-8e6e-4477-a39b-65786eba8e1f)
+ |
 
 ## Planilha de Defeitos
 
