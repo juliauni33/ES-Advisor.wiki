@@ -129,8 +129,6 @@ Figura 2: Exemplo de Planilha de Defeitos
 
 | Id  | Descrição do Teste | Resultado | Evidência |
 | --- | --- | --- | --- |
-
-
 | 1   | **Teste 1 – Funcionamento geral - mobile e desktop**<br><br>**Preparar**: Verifique se o site responsivo abre no link "https://juliauni33.github.io/ES-Advisor/home.html" <br><br>**Executar**: Clique na página com o link <br><br>**Verificar**: No desktop deve abrir com menu horizontal superior interativo.No mobile deve abrir com menu hamburger  | Aprovado | ![image](https://github.com/user-attachments/assets/0a62cac8-95b7-4125-a9da-31b8749b66d1) ![9edd09c9-7871-4d5d-a38d-75d1358b346e](https://github.com/user-attachments/assets/0e526f2a-480a-49dc-8e34-cfee8b3752bd) |
 | 2   | **Teste 2 – Lista de E-mails Aparecendo**<br><br>**Preparar**: Com o simulador já aberto após o clique no botão de iniciar.<br><br>**Executar**: Observe a lista lateral com os três botões de e-mails.<br><br>**Verificar**: Devem aparecer os botões com os nomes dos e-mails simulados: "Atualização de senha", "Promoção imperdível" e "Compra desconhecida". | Aprovado | ![image](https://github.com/user-attachments/assets/f27a39bc-a0c0-49dd-94cc-5c0269f0de4e) |
 | 3   | **Teste 3 – Visualização do Conteúdo do E-mail**<br><br>**Preparar:** A simulação já deve estar aberta.<br><br>**Executar:** Clique em um dos botões de e-mail (ex: “Atualização de senha”).<br><br>**Verificar:** O conteúdo do e-mail deve ser exibido no lado direito com as informações "De", "Para", "Assunto" e o corpo da mensagem. | Aprovado | ![image](https://github.com/user-attachments/assets/2562adba-cb5a-4d23-b9bb-d55e5b275755) |
