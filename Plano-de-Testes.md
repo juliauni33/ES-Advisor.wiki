@@ -98,8 +98,9 @@ Figura 1: Exemplo de Caderno de Teste
 
 Figura 2: Exemplo de Planilha de Defeitos
 
-| **Sistema** | \[Nome do Sistema\] | **Entrega** | \[Descritivo da entrega\] |
-| --- | --- | --- | --- |
+| **Sistema** | **Entrega** |
+| --- | --- |
+| \[Nome do Sistema\] | \[Descritivo da entrega\] |
 
 | Id  | Descrição do Defeito | Funcionalidade | Dono |
 | --- | --- | --- | --- |
@@ -110,9 +111,9 @@ Figura 2: Exemplo de Planilha de Defeitos
 
 ## Caderno de Testes
 
-| **Sistema** | ES Advisor | **Entrega** | MVP |
+| **Sistema** | **Data** | **Entrega** | **Responsável** |
 | --- | --- | --- | --- |
-| **Data** | 12/04/2025 | **Responsável** | Walter Ramos da Silva Junior |
+| ES Advisor | 12/04/2025 | MVP | Walter Ramos da Silva Junior |
 
 | Id  | Descrição do Teste | Resultado | Evidência |
 | --- | --- | --- | --- |
