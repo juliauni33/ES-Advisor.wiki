@@ -1,15 +1,3 @@
-# Sumário
-
-[1 Introdução 1](#_Toc195384203)
-
-[2 Descrição Geral 2](#_Toc195384204)
-
-[3 Requisitos Específicos 4](#_Toc195384205)
-
-[4 Definição de Pronto 10](#_Toc195384206)
-
-[5 Anexos 11](#_Toc195384207)
-
 # Introdução
 
 ## Propósito
@@ -113,30 +101,30 @@ Figura 5: Tela FAQ
 
 Os seguintes requisitos recomendados para execução do **MVP** do **ESAdvisor**:
 
-- Cliente:
-- _Hardware_:
-- **Processador**: Dual-core (Intel Core i3 ou equivalente);
-- **Memória** RAM: 2 GB mínimo (4 GB recomendado);
-- **Armazenamento**: 500 MB livres para cache e arquivos temporários;
-- **Conexão de Internet**: 5 Mbps mínimo (para carregamento ágil do site);
-- **Resolução de Tela**: 1024x768 ou superior.
-- _Software_:
-- **Sistema Operacional**: Windows 7+, macOS 10.12+, Linux (Ubuntu 18.04+);
-- **Navegador Compatível**:
-- Google Chrome (versão mais recente);
-- Mozilla Firefox (versão mais recente);
-- Microsoft Edge (versão mais recente);
-- Safari 12+ (para usuários Apple);
-- Suporte a **JavaScript** e **CSS3** ativado.
-- Servidor:
-- _Software_:
+### Cliente:
+* _Hardware_:
+1. **Processador**: Dual-core (Intel Core i3 ou equivalente);
+1. **Memória** RAM: 2 GB mínimo (4 GB recomendado);
+1. **Armazenamento**: 500 MB livres para cache e arquivos temporários;
+1. **Conexão de Internet**: 5 Mbps mínimo (para carregamento ágil do site);
+1. **Resolução de Tela**: 1024x768 ou superior.
+* _Software_:
+1. **Sistema Operacional**: Windows 7+, macOS 10.12+, Linux (Ubuntu 18.04+);
+1. **Navegador Compatível**:
+> Google Chrome (versão mais recente);
+> Mozilla Firefox (versão mais recente);
+> Microsoft Edge (versão mais recente);
+> Safari 12+ (para usuários Apple);
+1. Suporte a **JavaScript** e **CSS3** ativado.
+### Servidor:
+_Software_:
 - **Sistema Operacional**:
-- Linux (Ubuntu 20.04+, CentOS 7+, Debian 10+);
-- Windows Server (se necessário);
+> Linux (Ubuntu 20.04+, CentOS 7+, Debian 10+);
+> Windows Server (se necessário);
 - **Servidor Web**:
-- Apache HTTP Server 2.4+;
-- Nginx 1.18+;
-- Servidor estático (Vercel, Netlify, GitHub Pages, etc.);
+> Apache HTTP Server 2.4+;
+> Nginx 1.18+;
+> Servidor estático (Vercel, Netlify, GitHub Pages, etc.);
 - **Gerenciador de Domínio e DNS**: Cloudflare, AWS Route 53 ou similar;
 - **Certificado SSL**: Let's Encrypt ou similar para HTTPS.
 
