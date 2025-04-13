@@ -67,7 +67,7 @@ Os problemas encontrados serão registrados em uma **planilha de defeitos**.
 * **Alta**: Erros que impedem o funcionamento do site.
 * **Média**: Problemas que afetam a experiência, mas não impedem o uso.
 * **Baixa**: Ajustes estéticos e melhorias não críticas.
-* Correções serão feitas dentro das **Sprints** subsequentes, conforme a prioridade definida no **Backlog do Produto**.
+Correções serão feitas dentro das **Sprints** subsequentes, conforme a prioridade definida no **Backlog do Produto**.
 
 # Conclusão
 
