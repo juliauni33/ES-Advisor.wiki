@@ -84,11 +84,11 @@ Os seguintes diagramas, figuras ou documentos são complementares ao conteúdo a
 Figura 1: Exemplo de Caderno de Teste
 
 | **Sistema** | \[Nome do Sistema\] | **Entrega** | \[Descritivo da entrega\] |
-| --* | --* | --* | --* |
+| --- | --- | --- | --- |
 | **Data** | \[Data do teste\] | **Responsável** | \[Nome do Responsável\] |
 
 | Id  | Descrição do Teste | Resultado | Evidência |
-| --* | --* | --* | --* |
+| --- | --- | --- | --- |
 | 1   | \[Descreva o cenário de teste\] | Escolher um item. | \[inclua capturas de telas como evidências do teste\] |
 | 2   | \[Descreva o cenário de teste\] | Escolher um item. | \[inclua capturas de telas como evidências do teste\] |
 | 3   | \[Descreva o cenário de teste\] | Escolher um item. | \[inclua capturas de telas como evidências do teste\] |
@@ -99,10 +99,10 @@ Figura 1: Exemplo de Caderno de Teste
 Figura 2: Exemplo de Planilha de Defeitos
 
 | **Sistema** | \[Nome do Sistema\] | **Entrega** | \[Descritivo da entrega\] |
-| --* | --* | --* | --* |
+| --- | --- | --- | --- |
 
 | Id  | Descrição do Defeito | Funcionalidade | Dono |
-| --* | --* | --* | --* |
+| --- | --- | --- | --- |
 | 1   | \[Descreva os passos para reproduzir o defeito\] | \[funcionalidade/ página\] | \[Nome do responsável por identificar o defeito\] |
 | 2   | \[Descreva os passos para reproduzir o defeito\] | \[funcionalidade/ página\] | \[Nome do responsável por identificar o defeito\] |
 | 3   | \[Descreva os passos para reproduzir o defeito\] | \[funcionalidade/ página\] | \[Nome do responsável por identificar o defeito\] |
@@ -111,11 +111,11 @@ Figura 2: Exemplo de Planilha de Defeitos
 ## Caderno de Testes
 
 | **Sistema** | ES Advisor | **Entrega** | MVP |
-| --* | --* | --* | --* |
+| --- | --- | --- | --- |
 | **Data** | 12/04/2025 | **Responsável** | Walter Ramos da Silva Junior |
 
 | Id  | Descrição do Teste | Resultado | Evidência |
-| --* | --* | --* | --* |
+| --- | --- | --- | --- |
 | 1   | **Teste 1 – Início da Simulação**<br><br>**Preparar**: Verifique se o botão “Iniciar Simulação” está visível na tela inicial.<br><br>**Executar**: Clique no botão.<br><br>**Verificar**: A área do simulador deve aparecer na tela com os e-mails de exemplo. | Aprovado | ![] |
 | 2   | **Teste 2 – Lista de E-mails Aparecendo**<br><br>**Preparar**: Com o simulador já aberto após o clique no botão de iniciar.<br><br>**Executar**: Observe a lista lateral com os três botões de e-mails.<br><br>**Verificar**: Devem aparecer os botões com os nomes dos e-mails simulados: "Atualização de senha", "Promoção imperdível" e "Compra desconhecida". | Aprovado | ![] |
 | 3   | **Teste 3 – Visualização do Conteúdo do E-mail**<br><br>**Preparar:** A simulação já deve estar aberta.<br><br>**Executar:** Clique em um dos botões de e-mail (ex: “Atualização de senha”).<br><br>**Verificar:** O conteúdo do e-mail deve ser exibido no lado direito com as informações "De", "Para", "Assunto" e o corpo da mensagem. | Aprovado | ![] |
@@ -128,6 +128,6 @@ Figura 2: Exemplo de Planilha de Defeitos
 ## Planilha de Defeitos
 
 | **Sistema** | ES Advisor | **Entrega** | MVP |
-| --* | --* | --* | --* |
+| --- | --- | --- | --- |
 
 <table><tbody><tr><th><p>Id</p></th><th><p>Título do Defeito</p></th><th><p>Passos para Reprodução</p></th><th><p>Informações do Sistema</p></th><th><p>Etapa</p></th><th><p>Dono</p></th></tr><tr><td><p>1</p></td><td><p>Funcionamento do Toggle Menu</p></td><td><ol><li>Abra a página do Simulador em um dispositivo móvel.</li><li>Toque no Toggle Menu <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAD0AAABDCAIAAACgKJoPAAAAAXNSR0IArs4c6QAAAAlwSFlzAAAQTQAAEE0BZ4wB4AAAAbZJREFUaEPt2j1Lw2AQB3CfPE3apotFHYygaxcLEgRxEtHNQVzELyCC4LcSQYqKgwg6+REcVFQQBWehYJPmrQYCgrhc746QB65kvLvn31+P9IUq3/cnDHyoIre72Gp0XWeurhxV5WcxikbR5zC8Hyh/2W/vTDU6bpXj/s9mmRg6fxqWcdKFvWXWevymldzlvnDiLd4QAdkTiBJfjXjzWUImiTdEia9GvPksIZPEG6LEVyPefJaQSeINUeKrUVvn2+hpR0uHmwsb6PYkS3ovZ8ePJ4gJpu4JyXuvs7vqrSC0ipYkS2/eb6/erhETSLkR53G1mLonkptrA2BzxBvmxFVFup8cdPfX59fQUfL3nYvXy9PnHmICaU8cbTdrTcplaxsROm8h5Y7SOEgCyhWnMS43aU9wR7J0kbxZEuCGSG6cG7ZLvLFyuD7S/cTUz9/yPW3sZSHtydin8TXI/YTPEjJJvCFKfDXizWcJmSTeECW+GvHms4RMEm+IEl+NePNZQiaJN0SJr8ZY7/BpwKdQ3iTd7k/aM3ZtGvm7aHlJ/56kvVkvfAiyr1TVlW5ppSv/v/WP4fdd/wf/mZwlbD5XIwAAAABJRU5ErkJggg==">.</li></ol></td><td><p>Não acontece nada, o menu não abre como nas outras páginas (Boas vindas, Assistência e Informações).</p></td><td><p>Desenvolvimento/Teste</p></td><td><p>Walter Ramos da Silva Junior</p></td></tr><tr><td><p>2</p></td><td><p>Direção da lista de e-mails</p></td><td><ol><li>Abra a página do Simulador em um dispositivo móvel.</li><li>Toque botão “Iniciar Simulação”.</li></ol></td><td><p>A lista de e-mails fica na direção horizontal (linha) em larguras interiores a 720px.</p></td><td><p>Desenvolvimento/Teste</p></td><td><p>Walter Ramos da Silva Junior</p></td></tr><tr><td><p>3</p></td><td><p>[funcionalidade/ página]</p></td><td><p>[Descreva os passos para reproduzir o defeito].</p></td><td><p>[Descreva o defeito]</p></td><td><p>[Desenvolvimento/Teste ou Produção]</p></td><td><p>[Nome do responsável por identificar o defeito]</p></td></tr><tr><td><p>4</p></td><td><p>[funcionalidade/ página]</p></td><td><p>[Descreva os passos para reproduzir o defeito].</p></td><td><p>[Descreva o defeito]</p></td><td><p>[Desenvolvimento/Teste ou Produção]</p></td><td><p>[Nome do responsável por identificar o defeito]</p></td></tr></tbody></table>
