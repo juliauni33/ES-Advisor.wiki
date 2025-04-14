@@ -130,6 +130,8 @@ Figura 2: Exemplo de Planilha de Defeitos
 | **Sistema** | **Data** | **Entrega** | **Responsável** |
 | --- | --- | --- | --- |
 | ES Advisor | 13/04/2025 | MVP | Júlia Rocha Cavaignac |
+
+
 | Id  | Descrição do Teste | Resultado | Evidência |
 | --- | --- | --- | --- |
 | 1   | **Teste 1 – Funcionamento geral - mobile e desktop**<br><br>**Preparar**: Verifique se o site responsivo abre no link "https://juliauni33.github.io/ES-Advisor/home.html". <br><br>**Executar**: Abrir Boas-vindas do ES ADVISOR. <br><br>**Verificar**: No desktop deve abrir com menu horizontal superior interativo. No mobile deve abrir com menu hamburger.  | Aprovado | ![image](https://github.com/user-attachments/assets/0a62cac8-95b7-4125-a9da-31b8749b66d1) ![9edd09c9-7871-4d5d-a38d-75d1358b346e](https://github.com/user-attachments/assets/0e526f2a-480a-49dc-8e34-cfee8b3752bd) |
