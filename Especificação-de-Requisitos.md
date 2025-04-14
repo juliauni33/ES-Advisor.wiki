@@ -78,23 +78,23 @@ Esses requisitos não funcionais são fundamentais para garantir que o produto s
 Os seguintes _Wireframes_ são referência de UI para o desenvolvimento do produto podendo haver pequenas variações na implementação que serão consideradas como melhoria evolutiva das entregas a partir dos feedbacks.
 
 Figura 1: Tela Boas-vindas MVP
-![image](https://github.com/user-attachments/assets/1ed665cc-9874-4e44-a314-149049c2def9)
+![image](https://github.com/user-attachments/assets/0f7e5bc5-1997-41a5-9839-8dcbcf6c2ad9)
 
 
 Figura 2: Tela Simulador
-![image](https://github.com/user-attachments/assets/72ae7e21-ad7b-4144-b4fc-6eab609dffa8)
+![image](https://github.com/user-attachments/assets/26e7268d-59d7-40cd-a23d-4ae2c701f5e2)
 
 
 Figura 3: Tela Simulador - email
-![image](https://github.com/user-attachments/assets/a9f101f3-edde-4255-8946-e8ffca272420)
+![image](https://github.com/user-attachments/assets/fafbe6cd-4a0d-4c43-abd7-22c14cbe5d45)
 
 
 Figura 4: Tela Assistência
-![image](https://github.com/user-attachments/assets/33257c21-1e40-4a72-a781-bc2bb4320ab9)
+![image](https://github.com/user-attachments/assets/d1ca5131-30a0-47f7-a7b3-1024827775c1)
 
 
-Figura 5: Tela FAQ
-![image](https://github.com/user-attachments/assets/374b428f-f81d-4e83-a155-8c132bacb1c8)
+Figura 5: Tela Informações
+![image](https://github.com/user-attachments/assets/355fb096-2be5-4dd4-abb4-fbfc4eac38cb)
 
 
 ## Requisitos de Hardware e Software
