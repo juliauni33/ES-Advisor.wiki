@@ -114,7 +114,7 @@ Figura 2: Exemplo de Planilha de Defeitos
 | **Sistema** | **Data** | **Entrega** | **Responsável** |
 | --- | --- | --- | --- |
 | ES Advisor | 12/04/2025 | MVP | Walter Ramos da Silva Junior |
-| ES Advisor | 13/04/2025 | MVP | Júlia Rocha Cavaignac |
+
 
 | Id  | Descrição do Teste | Resultado | Evidência |
 | --- | --- | --- | --- |
@@ -127,6 +127,9 @@ Figura 2: Exemplo de Planilha de Defeitos
 | 7   | **Teste 7 – Reinício da Simulação após Feedback**<br><br>**Preparar**: O feedback foi fechado com clique fora.<br><br>**Executar**: Observe o conteúdo principal.<br><br>**Verificar**: O conteúdo do e-mail e a pergunta devem desaparecer, voltando ao estado inicial, apenas com os botões de e-mail visíveis. | Aprovado | ![image](https://github.com/user-attachments/assets/f9a58f96-df69-48db-bda2-dca299e3f848) |
 | 8   | **Teste 8 – Encerrar Simulação**<br><br>**Preparar**: A simulação está em andamento.<br><br>**Executar**: Clique no botão “Encerrar Simulação”.<br><br>**Verificar**: A simulação desaparece e o botão “Iniciar Simulação” volta a aparecer como no início. | Aprovado | ![image](https://github.com/user-attachments/assets/dc3d0777-8e6e-4477-a39b-65786eba8e1f) |
 
+| **Sistema** | **Data** | **Entrega** | **Responsável** |
+| --- | --- | --- | --- |
+| ES Advisor | 13/04/2025 | MVP | Júlia Rocha Cavaignac |
 | Id  | Descrição do Teste | Resultado | Evidência |
 | --- | --- | --- | --- |
 | 1   | **Teste 1 – Funcionamento geral - mobile e desktop**<br><br>**Preparar**: Verifique se o site responsivo abre no link "https://juliauni33.github.io/ES-Advisor/home.html". <br><br>**Executar**: Abrir Boas-vindas do ES ADVISOR. <br><br>**Verificar**: No desktop deve abrir com menu horizontal superior interativo. No mobile deve abrir com menu hamburger.  | Aprovado | ![image](https://github.com/user-attachments/assets/0a62cac8-95b7-4125-a9da-31b8749b66d1) ![9edd09c9-7871-4d5d-a38d-75d1358b346e](https://github.com/user-attachments/assets/0e526f2a-480a-49dc-8e34-cfee8b3752bd) |
